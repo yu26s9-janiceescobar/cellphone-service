@@ -2,11 +2,11 @@ package com.pluralsight;
 /*This class stores information about a cellphone, including serial number,
 *carrier, phone number and owner.*/
 public class CellPhone {
-    int serialNumber;
-    String model;
-    String carrier;
-    String phoneNumber;
-    String owner;
+    private int serialNumber;
+    private String model;
+    private String carrier;
+    private String phoneNumber;
+    private String owner;
 
     public CellPhone(int serialNumber, String model, String carrier, String phoneNumber, String owner) {
         this.serialNumber = serialNumber;
