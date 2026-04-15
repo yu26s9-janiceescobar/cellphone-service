@@ -17,7 +17,7 @@ public class CellPhoneApplication {
     /*Prompts user for phone information and creates a CellPhone object, and
     * displays the formatted phone information.*/
     public static void main(String[] args){
-        CellPhone c1 = new CellPhone(0,"","","","");
+        CellPhone c1 = new CellPhone();
         c1.setSerialNumber(promptForInt("What is the serial number? "));
         c1.setModel(promptForString("What model is the phone? "));
         c1.setCarrier(promptForString("Who is the carrier? "));
@@ -31,7 +31,7 @@ public class CellPhoneApplication {
         System.out.println("Carrier: " + c1.getCarrier());
         System.out.println("Phone Number: " + c1.getPhoneNumber());
         System.out.println("Owner: " + c1.getOwner());
-        
+
         //Uses the toString method to display cellphone information.
         System.out.print(c1);
     }
